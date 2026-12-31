@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Links e redes sociais de Guilherme Moura Silva">
+    <title>Links | Guilherme Moura Silva</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pet.css">
+    <script src="script.js" defer></script>
+    <script src="pet.js" defer></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true">
+      <symbol id="code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+      <symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m8 12-2 10 6-3 6 3-2-10"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+      <symbol id="moon" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></symbol>
+      <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
+    </svg>
+    <canvas id="network" aria-hidden="true"></canvas>
+    <main class="container">
+      <header class="profile">
+        <div class="avatar-ring">
+          <span id="initials" class="initials">GM</span>
+          <img id="avatar" alt="Foto de Guilherme Moura Silva" hidden>
+        </div>
+        <h1>Guilherme Moura Silva</h1>
+        <p class="handle">@Guilherme-Moura-Silva</p>
+        <p class="status"><span class="pulse"></span> Desenvolvedor</p>
+      </header>
+
+      <div class="theme-switch" role="group" aria-label="Tema da página">
+        <button type="button" data-theme="dark" aria-pressed="true">
+          <svg class="icon"><use href="#moon"/></svg> Escuro
+        </button>
+        <button type="button" data-theme="light" aria-pressed="false">
+          <svg class="icon"><use href="#sun"/></svg> Claro
+        </button>
+      </div>
+
+      <section class="links" aria-label="Links principais">
+        <a id="portfolio" class="link-card unavailable" aria-disabled="true">
+          <span class="link-icon"><svg class="icon"><use href="#code"/></svg></span>
+          <span class="link-text"><strong>Meu Portfólio</strong><small id="portfolio-description">Em breve</small></span>
+          <svg class="icon arrow"><use href="#arrow"/></svg>
+        </a>
+        <a class="link-card" href="https://github.com/Guilherme-Moura-Silva/certificados" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon"><svg class="icon"><use href="#award"/></svg></span>
+          <span class="link-text"><strong>Certificados</strong><small>Cursos e formações</small></span>
+          <svg class="icon arrow"><use href="#arrow"/></svg>
+        </a>
+      </section>
+
+      <nav class="social" aria-label="Redes sociais">
+        <a href="https://github.com/Guilherme-Moura-Silva" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="icones/github.svg" alt="" width="24" height="24"></a>
+        <a href="https://www.linkedin.com/in/guilherme-moura-silva-6493b83a7/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><img src="icones/linkedin.svg" alt="" width="24" height="24"></a>
+        <a href="https://www.instagram.com/guiim0ura/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><img src="icones/instagram.svg" alt="" width="24" height="24"></a>
+      </nav>
+      <footer>
+        <span>$</span> desenvolvido por
+        <a href="https://github.com/Guilherme-Moura-Silva" target="_blank" rel="noopener noreferrer">Guilherme Moura Silva</a>
+      </footer>
+    </main>
+      <div class="critter" id="critter">
+      <div class="say" id="critter-say" role="status" aria-live="polite"></div>
+      <div class="in" role="button" tabindex="0" aria-label="Interagir com o pet">
+        <div class="puff"></div>
+        <div class="b">
+          <div class="rg"></div>
+          <div class="e l"></div>
+          <div class="e r"></div>
+        </div>
+        <div class="f l"></div>
+        <div class="f r"></div>
+        <div class="desk-scene" aria-hidden="true">
+          <div class="notebook"><div class="nb-lid"></div><div class="nb-base"></div></div>
+          <div class="desk-top"></div><div class="desk-leg"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
